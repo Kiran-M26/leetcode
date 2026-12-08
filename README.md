@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/Kiran-M26/leetcode/tree/master/3823-reverse-letters-then-special-characters-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/Kiran-M26/leetcode/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Kiran-M26/leetcode/tree/master/3921-score-validator) |
+| [3959-check-good-integer](https://github.com/Kiran-M26/leetcode/tree/master/3959-check-good-integer) |
 | [4020-elevator-requests-i](https://github.com/Kiran-M26/leetcode/tree/master/4020-elevator-requests-i) |
 ## Prefix Sum
 |  |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3432-count-partitions-with-even-sum-difference](https://github.com/Kiran-M26/leetcode/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3870-count-commas-in-range](https://github.com/Kiran-M26/leetcode/tree/master/3870-count-commas-in-range) |
 | [3894-traffic-signal-color](https://github.com/Kiran-M26/leetcode/tree/master/3894-traffic-signal-color) |
+| [3959-check-good-integer](https://github.com/Kiran-M26/leetcode/tree/master/3959-check-good-integer) |
 ## Two Pointers
 |  |
 | ------- |
