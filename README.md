@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3884-first-matching-character-from-both-ends](https://github.com/Kiran-M26/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Kiran-M26/leetcode/tree/master/3894-traffic-signal-color) |
 | [3921-score-validator](https://github.com/Kiran-M26/leetcode/tree/master/3921-score-validator) |
+| [4006-count-valid-prefixes](https://github.com/Kiran-M26/leetcode/tree/master/4006-count-valid-prefixes) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/Kiran-M26/leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Kiran-M26/leetcode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2351-first-letter-to-appear-twice](https://github.com/Kiran-M26/leetcode/tree/master/2351-first-letter-to-appear-twice) |
+| [4006-count-valid-prefixes](https://github.com/Kiran-M26/leetcode/tree/master/4006-count-valid-prefixes) |
 ## Greedy
 |  |
 | ------- |
