@@ -215,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Kiran-M26/leetcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Kiran-M26/leetcode/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/Kiran-M26/leetcode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Kiran-M26/leetcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/Kiran-M26/leetcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Kiran-M26/leetcode/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Kiran-M26/leetcode/tree/master/0367-valid-perfect-square) |
@@ -401,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Kiran-M26/leetcode/tree/master/0319-bulb-switcher) |
 | [3227-vowels-game-in-a-string](https://github.com/Kiran-M26/leetcode/tree/master/3227-vowels-game-in-a-string) |
 ## Game Theory
 |  |
